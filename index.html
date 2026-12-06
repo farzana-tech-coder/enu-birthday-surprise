@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff4f2">
+  <meta name="description" content="A little birthday surprise made with love for Enu.">
+  <title>For Enu, With Love ♥</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="floating-hearts" aria-hidden="true" id="floatingHearts"></div>
+
+  <header class="topbar">
+    <a class="wordmark" href="#home">a little something <span>♥</span></a>
+    <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false">
+      <span class="music-icon">♫</span><span id="musicLabel">Play a little music</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="screen hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">A tiny surprise, made just for you</p>
+        <div class="hero-heart" aria-hidden="true">♥</div>
+        <h1>Hey, <em>Enu!</em></h1>
+        <p class="hero-copy">Today is all about you.<br>So I made you a little corner of the internet.</p>
+        <button class="primary-btn" id="openSurprise">Open your surprise <span>→</span></button>
+        <p class="tiny-note">P.S. Keep smiling while you scroll. It suits you.</p>
+      </div>
+      <div class="hero-stamp" aria-hidden="true"><span>MADE</span><b>WITH</b><span>LOVE</span><i>♥</i></div>
+      <a class="scroll-cue" href="#letter">a little more <span>↓</span></a>
+    </section>
+
+    <section class="screen letter-section" id="letter">
+      <div class="section-kicker">01 · A note for you</div>
+      <h2>Something from<br><em>my heart.</em></h2>
+      <p class="section-intro">A little letter, just for the birthday boy.</p>
+      <button class="envelope" id="envelope" type="button" aria-expanded="false" aria-label="Open the love letter">
+        <span class="envelope-back"></span>
+        <span class="letter-paper">
+          <span class="letter-small">To my favourite person,</span>
+          <span class="letter-preview">There are a few things<br>I want you to know…</span>
+          <span class="letter-sign">♥</span>
+        </span>
+        <span class="envelope-flap"></span>
+        <span class="envelope-front"></span>
+        <span class="envelope-seal">♥</span>
+      </button>
+      <p class="tap-hint" id="envelopeHint">Tap the envelope to open your letter</p>
+      <div class="letter-reveal" id="letterReveal" hidden>
+        <p>My dear Enu,</p>
+        <p>Happy birthday to the person who makes ordinary days feel a little more special. I hope this new year brings you peaceful mornings, exciting opportunities, good health, and all the happiness your heart can hold.</p>
+        <p>Thank you for being you — for the little things, the laughs, the care, and the memories we keep making. No matter how busy life gets, I hope you always remember how loved and appreciated you are.</p>
+        <p>Today, and every day, I’m cheering for you.</p>
+        <p class="letter-end">With all my love, <span>♥</span></p>
+      </div>
+    </section>
+
+    <section class="screen reasons-section" id="reasons">
+      <div class="section-kicker">02 · The little things</div>
+      <h2>Reasons you’re<br><em>my favourite.</em></h2>
+      <p class="section-intro">A few little things that make you, wonderfully you.</p>
+      <div class="reason-grid">
+        <article class="reason-card"><span class="reason-icon">☼</span><span class="reason-number">01</span><h3>Your smile</h3><p>It has a way of making even a long day feel lighter.</p></article>
+        <article class="reason-card"><span class="reason-icon">♡</span><span class="reason-number">02</span><h3>Your kind heart</h3><p>The care you show in your own little ways means so much.</p></article>
+        <article class="reason-card"><span class="reason-icon">✦</span><span class="reason-number">03</span><h3>Your determination</h3><p>I love watching you work towards the things you dream of.</p></article>
+        <article class="reason-card"><span class="reason-icon">☁</span><span class="reason-number">04</span><h3>Just being you</h3><p>Even the simplest moments are special when they’re with you.</p></article>
+      </div>
+      <p class="small-script">And honestly… I could keep going. ♡</p>
+    </section>
+
+    <section class="screen cake-section" id="cake">
+      <div class="section-kicker">03 · Make a wish</div>
+      <h2>It’s your day,<br><em>birthday boy!</em></h2>
+      <p class="section-intro">Take a breath, make a wish, and tap the candles.</p>
+      <div class="cake-scene">
+        <div class="sparkle s1">✦</div><div class="sparkle s2">✧</div><div class="sparkle s3">✦</div>
+        <div class="candles">
+          <button class="candle lit" aria-label="Blow out candle one"><span class="flame"></span><span class="wick"></span></button>
+          <button class="candle lit" aria-label="Blow out candle two"><span class="flame"></span><span class="wick"></span></button>
+          <button class="candle lit" aria-label="Blow out candle three"><span class="flame"></span><span class="wick"></span></button>
+        </div>
+        <div class="cake-top"></div><div class="cake-body"><span>HAPPY</span><b>BIRTHDAY</b><i>♥</i></div>
+        <div class="cake-plate"></div>
+      </div>
+      <p class="wish-message" id="wishMessage">Tap each little flame to make your wish come true.</p>
+      <button class="outline-btn" id="wishButton" type="button">Make a wish ✨</button>
+    </section>
+
+    <section class="screen finale" id="finale">
+      <div class="finale-sparkle">✧</div>
+      <p class="eyebrow">One last thing, Enu</p>
+      <h2>May life be as<br><em>beautiful as your heart.</em></h2>
+      <p class="finale-copy">More laughter. More adventures. More dreams coming true.<br>And a hundred little reasons to smile every day.</p>
+      <div class="final-heart">♥</div>
+      <p class="final-signoff">Happy birthday, my Enu.</p>
+      <button class="primary-btn" id="celebrateButton">Celebrate again <span>♥</span></button>
+      <footer>Made with love, just for you · <span>♥</span></footer>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
